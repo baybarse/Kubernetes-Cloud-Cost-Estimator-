@@ -1,6 +1,6 @@
 {
   "provider": "azure",
-  "lastUpdated": "2026-11-30T17:46:17.176Z",
+  "lastUpdated": "2026-12-07T17:53:07.421Z",
   "regions": {
     "eastus": {
       "displayName": "East US",
@@ -81,9 +81,9 @@
       "displayName": "Central US",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0618,
+          "perVCpuHour": 0.0617,
           "perGiBHour": 0.0154,
-          "itemCount": 600
+          "itemCount": 620
         },
         "compute_optimized": {
           "perVCpuHour": 0.0982,
