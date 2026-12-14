@@ -1,6 +1,6 @@
 {
   "provider": "azure",
-  "lastUpdated": "2026-12-07T17:53:07.421Z",
+  "lastUpdated": "2026-12-14T23:54:08.740Z",
   "regions": {
     "eastus": {
       "displayName": "East US",
@@ -56,9 +56,9 @@
       "displayName": "Southeast Asia",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0699,
-          "perGiBHour": 0.0175,
-          "itemCount": 501
+          "perVCpuHour": 0.0704,
+          "perGiBHour": 0.0176,
+          "itemCount": 535
         },
         "compute_optimized": {
           "perVCpuHour": 0.1211,
@@ -131,9 +131,9 @@
       "displayName": "Japan East",
       "instanceFamilies": {
         "general_purpose": {
-          "perVCpuHour": 0.0734,
-          "perGiBHour": 0.0184,
-          "itemCount": 505
+          "perVCpuHour": 0.074,
+          "perGiBHour": 0.0185,
+          "itemCount": 539
         },
         "compute_optimized": {
           "perVCpuHour": 0.1238,

@@ -1,6 +1,6 @@
 {
   "provider": "aws",
-  "lastUpdated": "2026-12-07T17:52:42.182Z",
+  "lastUpdated": "2026-12-14T23:53:24.459Z",
   "regions": {
     "us-east-1": {
       "displayName": "US East (N. Virginia)",
